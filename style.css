@@ -1,0 +1,17 @@
+#c{
+display: grid;
+justify-content: center;
+align-items: center;
+}
+#one{
+background-color: black;
+height:150px;
+width:300px;
+color:white;
+}
+#two{
+background-color: black;
+height:100px;
+width:200px;
+color:white;
+}
